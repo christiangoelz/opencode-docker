@@ -29,7 +29,7 @@ usage() {
 }
 
 RUN_OPENCODE=false
-NO_CLIPBOARD=false
+NO_CLIPBOARD=true
 NETWORK_HOST=false
 
 while [[ $# -gt 0 ]]; do
